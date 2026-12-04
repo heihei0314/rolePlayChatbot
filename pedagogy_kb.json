@@ -1,0 +1,906 @@
+[
+  {
+    "id": "KB_001",
+    "source": "Crouch_Mazur.pdf (p.1-1) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "active learning",
+      "student engagement",
+      "conceptual understanding",
+      "collaborative learning"
+    ],
+    "guideline": "GTAs should encourage students to engage with course material before class by implementing pre-class written responses to readings. During class, facilitate discussions that promote collaborative problem-solving and conceptual reasoning, allowing students to learn from each other. Evaluate the effectiveness of this approach by assessing improvements in student understanding and engagement through formative assessments."
+  },
+  {
+    "id": "KB_002",
+    "source": "Crouch_Mazur.pdf (p.1-1) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "active engagement",
+      "cooperative learning",
+      "student understanding",
+      "peer instruction",
+      "discussion",
+      "problem-solving",
+      "reading exercises"
+    ],
+    "guideline": "GTAs should implement Peer Instruction by incorporating questions during lectures that encourage student interaction and address misunderstandings. Educators can evaluate its effectiveness by analyzing improvements in student understanding over time and refining instructional materials based on feedback and performance."
+  },
+  {
+    "id": "KB_003",
+    "source": "Crouch_Mazur.pdf (p.1-1) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "engagement",
+      "conceptual understanding",
+      "discussion",
+      "conceptest",
+      "active learning"
+    ],
+    "guideline": "A GTA should facilitate Peer Instruction by presenting a core concept followed by a ConcepTest question, allowing students to think individually before discussing their answers with peers. The educator evaluates the effectiveness of this method by observing student engagement during discussions and assessing changes in their answers after peer interactions."
+  },
+  {
+    "id": "KB_004",
+    "source": "Crouch_Mazur.pdf (p.1-2) - ConcepTest Questioning",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "conceptual understanding",
+      "active learning",
+      "student participation",
+      "reading comprehension",
+      "assessment",
+      "feedback"
+    ],
+    "guideline": "GTAs should encourage students to engage in discussions around ConcepTests by polling their answers before and after discussions to gauge understanding. Educators can evaluate the effectiveness of this approach by analyzing improvements in student performance on ConcepTests and related exam questions, as well as monitoring participation and engagement levels throughout the semester."
+  },
+  {
+    "id": "KB_005",
+    "source": "Crouch_Mazur.pdf (p.2-2) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "active learning",
+      "student engagement",
+      "peer instruction",
+      "conceptual understanding",
+      "discussion",
+      "collaborative learning"
+    ],
+    "guideline": "GTAs should facilitate Peer Instruction by encouraging students to discuss and explain concepts to one another during class. Educators can evaluate the effectiveness of this approach by assessing improvements in student performance on conceptual assessments, such as the Force Concept Inventory, before and after the implementation of Peer Instruction."
+  },
+  {
+    "id": "KB_006",
+    "source": "Crouch_Mazur.pdf (p.2-2) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "active learning",
+      "student engagement",
+      "normalized gain",
+      "quantitative problem solving"
+    ],
+    "guideline": "GTAs should facilitate discussions during peer instruction sessions, encouraging students to explain concepts to each other and ask questions. Educators can evaluate the effectiveness of peer instruction by comparing pretest and posttest scores, as well as monitoring improvements in problem-solving skills through assessments like the Mechanics Baseline Test."
+  },
+  {
+    "id": "KB_007",
+    "source": "Crouch_Mazur.pdf (p.2-2) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "student engagement",
+      "active learning",
+      "conceptual understanding",
+      "feedback"
+    ],
+    "guideline": "GTAs should facilitate discussions among students during peer instruction sessions, encouraging them to explain concepts to one another. Educators can evaluate the effectiveness of this approach by analyzing improvements in student performance on assessments and observing increased engagement during class."
+  },
+  {
+    "id": "KB_008",
+    "source": "Crouch_Mazur.pdf (p.2-3) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "student engagement",
+      "conceptual understanding",
+      "active learning",
+      "conceptests"
+    ],
+    "guideline": "GTAs should facilitate discussions around ConcepTests to enhance student understanding. After presenting a ConcepTest, encourage students to discuss their reasoning in small groups, as this has been shown to significantly increase the percentage of correct answers, especially when initial correct responses are around 50%. Educators can evaluate the effectiveness of this approach by comparing pre- and post-discussion response rates."
+  },
+  {
+    "id": "KB_009",
+    "source": "Crouch_Mazur.pdf (p.3-3) - ConcepTest Discussion",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "conceptual understanding",
+      "peer discussion",
+      "answer revision",
+      "student engagement",
+      "active learning"
+    ],
+    "guideline": "GTAs should encourage students to discuss their answers during ConcepTests, as this often leads to improved understanding and correct answers. Educators can evaluate the effectiveness of this approach by analyzing the percentage of students who change their answers from incorrect to correct after discussion."
+  },
+  {
+    "id": "KB_010",
+    "source": "Crouch_Mazur.pdf (p.3-4) - ConcepTest Questioning",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "conceptual understanding",
+      "active learning",
+      "student engagement",
+      "peer discussion",
+      "formative assessment"
+    ],
+    "guideline": "GTA should use ConcepTests to assess students' understanding of key concepts before and after discussions. Encourage students to discuss their reasoning with peers, as even strong students may struggle with these questions, promoting deeper learning. Evaluate the effectiveness by observing changes in student responses and their ability to articulate concepts during discussions."
+  },
+  {
+    "id": "KB_011",
+    "source": "Crouch_Mazur.pdf (p.4-4) - ConcepTest Implementation",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "conceptual understanding",
+      "peer instruction",
+      "student engagement",
+      "discussion",
+      "assessment"
+    ],
+    "guideline": "GTAs should facilitate discussions around ConcepTests to help students articulate their understanding and reasoning. After discussions, evaluate students' mastery through free-response questions that require them to apply concepts in new contexts, ensuring they can generalize their learning."
+  },
+  {
+    "id": "KB_012",
+    "source": "Crouch_Mazur.pdf (p.4-4) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "conceptests",
+      "student engagement",
+      "reading incentives",
+      "ta training"
+    ],
+    "guideline": "GTAs should encourage students to prepare for class by completing assigned readings, emphasizing the importance of understanding key concepts before engaging in discussions. To evaluate this, GTAs can implement reading quizzes to motivate students and assess their comprehension, ensuring that class time is used effectively for deeper exploration of challenging material."
+  },
+  {
+    "id": "KB_013",
+    "source": "Crouch_Mazur.pdf (p.4-4) - Just-in-Time Teaching Reading Assignments",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "reading assignments",
+      "student engagement",
+      "feedback",
+      "class preparation",
+      "effort-based grading"
+    ],
+    "guideline": "GTA should encourage students to complete reading assignments by implementing a three-question web-based assignment that probes difficult aspects of the reading. Evaluate students based on the effort of their responses rather than correctness, which allows for more challenging questions and provides insights into student confusion and interests, enhancing class preparation."
+  },
+  {
+    "id": "KB_014",
+    "source": "Crouch_Mazur.pdf (p.4-5) - Cooperative Problem Solving",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "cooperative learning",
+      "problem solving",
+      "discussion sections",
+      "hands-on activities",
+      "quantitative reasoning"
+    ],
+    "guideline": "GTAs should facilitate cooperative problem-solving activities during discussion sections by encouraging students to work together on problems and share their reasoning. Educators can evaluate the effectiveness of this approach by observing student engagement and improvement in problem-solving skills over time."
+  },
+  {
+    "id": "KB_015",
+    "source": "Crouch_Mazur.pdf (p.5-5) - Collaborative Problem Solving",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "group work",
+      "problem solving",
+      "student engagement",
+      "instructor guidance",
+      "homework",
+      "peer learning"
+    ],
+    "guideline": "During workshops, GTAs should facilitate group work by encouraging students to discuss their problem-solving approaches and reasoning. Instead of providing direct answers, GTAs should ask guiding questions that lead students to discover solutions themselves. Educators can evaluate this approach by observing student interactions and assessing the correctness of individual homework submissions."
+  },
+  {
+    "id": "KB_016",
+    "source": "Crouch_Mazur.pdf (p.5-5) - Peer Instruction",
+    "personas": [
+      "The Skeptic",
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "active learning",
+      "conceptual understanding",
+      "student motivation",
+      "peer instruction",
+      "classroom engagement"
+    ],
+    "guideline": "GTAs should emphasize the importance of conceptual understanding over rote memorization by incorporating conceptual questions into assessments and explaining the rationale behind the teaching methods. To evaluate this approach, GTAs can monitor student engagement and feedback, ensuring that students recognize the value of active participation in their learning process."
+  },
+  {
+    "id": "KB_017",
+    "source": "Crouch_Mazur.pdf (p.5-5) - Interactive Teaching Approach",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "student evaluation",
+      "interactive learning",
+      "course feedback",
+      "student satisfaction",
+      "attitude assessment"
+    ],
+    "guideline": "When implementing an interactive teaching approach, GTAs should actively solicit and consider student feedback on their experiences. Evaluating the effectiveness of this approach involves analyzing both quantitative scores and qualitative comments, while also being aware of external factors that may influence student satisfaction, such as course timing and student demographics."
+  },
+  {
+    "id": "KB_018",
+    "source": "Crouch_Mazur.pdf (p.5-5) - ConcepTest Selection",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "conceptest",
+      "student misunderstandings",
+      "active learning",
+      "assessment",
+      "discussion",
+      "conceptual understanding"
+    ],
+    "guideline": "When selecting ConcepTests, GTAs should ensure that questions are designed to explore key concepts and reveal common student misunderstandings. Evaluate the effectiveness of these tests by checking that 35%-70% of students answer correctly before discussion, as this range indicates a balance between challenge and accessibility that fosters productive dialogue."
+  },
+  {
+    "id": "KB_019",
+    "source": "Crouch_Mazur.pdf (p.5-6) - ConcepTest Questioning",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "multiple-choice",
+      "open-ended questions",
+      "student engagement",
+      "discussion",
+      "polling",
+      "problem-solving",
+      "strategy"
+    ],
+    "guideline": "Instructors should use multiple-choice and open-ended questions to gauge student understanding and promote discussion. After students answer individually, the instructor can facilitate a discussion by presenting common answers or strategies, encouraging students to articulate their reasoning. This approach helps identify misconceptions and fosters deeper understanding of the material."
+  },
+  {
+    "id": "KB_020",
+    "source": "Crouch_Mazur.pdf (p.6-6) - ConcepTests",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "conceptual understanding",
+      "active learning",
+      "class time",
+      "student engagement",
+      "lecture strategy"
+    ],
+    "guideline": "GTAs should incorporate ConcepTests into their teaching to promote active learning and gauge student understanding. When using ConcepTests, it's important to provide incorrect answer choices that reflect common misconceptions, allowing students to learn from their mistakes. Educators should evaluate the effectiveness of this approach by observing student engagement and understanding during subsequent discussions and assessments."
+  },
+  {
+    "id": "KB_021",
+    "source": "Crouch_Mazur.pdf (p.6-6) - Teaching Assistant Motivation",
+    "personas": [
+      "The Skeptic",
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "ta training",
+      "student engagement",
+      "active learning",
+      "conceptests",
+      "motivation",
+      "peer discussion"
+    ],
+    "guideline": "To effectively motivate TAs, explain the rationale behind active teaching methods and share data on their positive impact on student learning. Encourage TAs to attend lectures to observe these methods in action and engage them in discussions about challenging ConcepTests to foster their understanding and enthusiasm."
+  },
+  {
+    "id": "KB_022",
+    "source": "Crouch_Mazur.pdf (p.6-6) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "concept tests",
+      "student engagement",
+      "active learning",
+      "teaching resources",
+      "physics education"
+    ],
+    "guideline": "GTAs should incorporate ConcepTests related to the course material to help students recognize gaps in their understanding. During weekly meetings, GTAs can discuss the upcoming material and the pedagogical approaches to use, ensuring that they are prepared to facilitate active learning in their sections."
+  },
+  {
+    "id": "KB_023",
+    "source": "Crouch_Mazur.pdf (p.6-7) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "student engagement",
+      "pre-class reading",
+      "discussion sections",
+      "conceptual understanding",
+      "nontraditional teaching"
+    ],
+    "guideline": "GTAs should encourage students to engage with pre-class reading materials to enhance their understanding before discussions. During discussions, GTAs can facilitate Peer Instruction by prompting students to explain concepts to each other, fostering deeper comprehension. Educators can evaluate the effectiveness of this approach by monitoring improvements in student test scores and gathering feedback on student attitudes towards the learning process."
+  },
+  {
+    "id": "KB_024",
+    "source": "Crouch_Mazur.pdf (p.7-7) - Active Learning and Cooperative Learning",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "active learning",
+      "cooperative learning",
+      "group work",
+      "student engagement",
+      "problem solving",
+      "peer instruction"
+    ],
+    "guideline": "GTAs should incorporate active learning strategies, such as cooperative group work and peer instruction, to enhance student engagement and understanding. Educators can evaluate the effectiveness of these strategies by observing student participation and assessing improvements in problem-solving skills through collaborative activities."
+  },
+  {
+    "id": "KB_025",
+    "source": "Crouch_Mazur.pdf (p.7-7) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Skeptic"
+    ],
+    "keywords": [
+      "active learning",
+      "student engagement",
+      "peer discussion",
+      "classroom polling",
+      "feedback"
+    ],
+    "guideline": "GTA should facilitate peer instruction by encouraging students to discuss concepts with each other before formal instruction. This can be evaluated by observing student interactions and assessing their understanding through follow-up questions or polling methods."
+  },
+  {
+    "id": "KB_026",
+    "source": "Crouch_Mazur.pdf (p.7-7) - ConcepTest Questioning",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "student responses",
+      "conceptual understanding",
+      "feedback methods",
+      "data collection",
+      "multiple-choice",
+      "anonymity"
+    ],
+    "guideline": "GTA should use multiple-choice ConcepTests to gauge student understanding and facilitate peer discussion. Evaluate student responses based on the quality of their explanations rather than just correct answers, ensuring that the focus remains on conceptual understanding."
+  },
+  {
+    "id": "KB_027",
+    "source": "Crouch_Mazur.pdf (p.7-7) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "collaboration",
+      "engagement",
+      "active learning",
+      "student interaction"
+    ],
+    "guideline": "GTAs should facilitate Peer Instruction by encouraging students to discuss and explain concepts to each other during class. This approach not only enhances understanding but also allows educators to assess student comprehension through their interactions and responses."
+  },
+  {
+    "id": "KB_028",
+    "source": "Crouch_Mazur.pdf (p.7-7) - Statistical Significance in Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Skeptic"
+    ],
+    "keywords": [
+      "statistical significance",
+      "p-value",
+      "mean score",
+      "t-test",
+      "student assessment"
+    ],
+    "guideline": "When discussing assessment results with students, explain the concept of statistical significance and the meaning of p-values, particularly how a p-value below 0.05 indicates a significant difference in performance. Encourage students to understand that improvements in scores can be attributed to effective teaching methods rather than random variation."
+  },
+  {
+    "id": "KB_029",
+    "source": "Crouch_Mazur.pdf (p.7-8) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "peer instruction",
+      "student engagement",
+      "active learning",
+      "feedback",
+      "collaboration"
+    ],
+    "guideline": "When using Peer Instruction, GTAs should encourage students to discuss concepts with their peers before the instructor provides clarification. This approach fosters deeper understanding and allows the educator to gauge student comprehension through their interactions and feedback."
+  },
+  {
+    "id": "KB_030",
+    "source": "Crouch_Mazur.pdf (p.8-8) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Skeptic"
+    ],
+    "keywords": [
+      "peer instruction",
+      "interactive teaching",
+      "student engagement",
+      "collaborative learning",
+      "feedback"
+    ],
+    "guideline": "GTAs should encourage students to discuss concepts with their peers during class, facilitating a deeper understanding through collaboration. Educators can evaluate the effectiveness of this approach by observing student interactions and assessing improvements in conceptual understanding through follow-up questions or assessments."
+  },
+  {
+    "id": "KB_031",
+    "source": "hand-out-peerinstruction.pdf (p.1-2) - Peer Instruction",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "concept test",
+      "active learning",
+      "student engagement",
+      "feedback",
+      "problem-solving"
+    ],
+    "guideline": "GTAs should implement peer instruction by posing short conceptual questions during lectures and allowing students time to think and discuss their answers with peers. Educators can evaluate the effectiveness of this approach by observing student engagement and the quality of discussions, as well as by analyzing the results of concept tests to ensure understanding of key concepts."
+  },
+  {
+    "id": "KB_032",
+    "source": "hand-out-peerinstruction.pdf (p.2-2) - Preclass Reading Assignments",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "reading assignments",
+      "class preparation",
+      "student engagement",
+      "self-monitoring",
+      "quizzes"
+    ],
+    "guideline": "GTAs should ensure that preclass reading assignments are aligned with class discussions and provide explicit prompts to guide students on what to focus on. During class, refer to the pre-reading material to reinforce learning without re-teaching, and clarify the benefits of the reading to enhance student engagement."
+  },
+  {
+    "id": "KB_033",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.8-9) - Background Knowledge Probe",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "prior knowledge",
+      "assessment",
+      "engagement",
+      "understanding",
+      "feedback"
+    ],
+    "guideline": "A GTA should use the Background Knowledge Probe at the beginning of a lesson to assess students' existing knowledge on the topic. This technique helps identify gaps in understanding and allows the educator to tailor the lesson accordingly, ensuring that all students are engaged and able to build on their prior knowledge."
+  },
+  {
+    "id": "KB_034",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.9-10) - Classroom Opinion Polls",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "student feedback",
+      "engagement",
+      "classroom dynamics",
+      "opinions",
+      "learning preferences"
+    ],
+    "guideline": "GTAs should use classroom opinion polls to gather students' thoughts and feelings about course content and teaching methods. This can help identify areas of confusion and improve engagement. Educators can evaluate the effectiveness of this technique by analyzing the responses to adjust their teaching strategies accordingly."
+  },
+  {
+    "id": "KB_035",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.10-11) - Classroom Assessment Techniques",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "assessment",
+      "teaching effectiveness",
+      "student learning",
+      "faculty involvement",
+      "educational reform"
+    ],
+    "guideline": "GTAs should actively engage in classroom assessment techniques to evaluate how well students are learning and how effectively they are teaching. This involves collecting feedback from students, analyzing assessment data, and adjusting teaching methods accordingly. Educators can evaluate the effectiveness of these techniques by measuring improvements in student understanding and performance over time."
+  },
+  {
+    "id": "KB_036",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.11-12) - Classroom Assessment",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "assessment",
+      "feedback",
+      "teaching effectiveness",
+      "student learning",
+      "continuous monitoring"
+    ],
+    "guideline": "GTAs should engage in continuous assessment by actively seeking feedback from students about their learning experiences. This can be done through informal surveys or discussions that help identify areas of confusion or difficulty. Educators can evaluate the effectiveness of their teaching by analyzing this feedback and making necessary adjustments to their instructional strategies."
+  },
+  {
+    "id": "KB_037",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.12-12) - Classroom Assessment Techniques",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "assessment",
+      "feedback",
+      "learning",
+      "teaching",
+      "evaluation",
+      "student progress"
+    ],
+    "guideline": "GTAs should implement Classroom Assessment Techniques by creating and administering assessments tailored to their teaching goals and the specific needs of their students. They should continuously monitor student learning and use the feedback to adjust their teaching methods, ensuring that they are effectively supporting student progress."
+  },
+  {
+    "id": "KB_038",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.12-13) - Classroom Assessment Techniques (CATs)",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "classroom assessment",
+      "teaching improvement",
+      "student feedback",
+      "workshops",
+      "faculty development"
+    ],
+    "guideline": "GTAs should familiarize themselves with various Classroom Assessment Techniques to enhance their teaching effectiveness. They can implement these techniques to gather feedback from students, which can inform instructional adjustments. Evaluation of these techniques can be done through reflective practices and discussions with colleagues about their impact on student learning."
+  },
+  {
+    "id": "KB_039",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.13-13) - Teaching Goals Inventory (TGI)",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "teaching goals",
+      "assessment techniques",
+      "self-scorable",
+      "classroom research",
+      "workshops"
+    ],
+    "guideline": "GTAs should utilize the Teaching Goals Inventory to identify and clarify their teaching objectives, allowing them to select the most suitable assessment techniques for their courses. Educators can evaluate the effectiveness of this approach by reflecting on how well the chosen techniques align with their stated goals and the feedback received from students."
+  },
+  {
+    "id": "KB_040",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.13-14) - Classroom Assessment Techniques (CATs)",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "assessment",
+      "teaching goals",
+      "classroom techniques",
+      "evaluation",
+      "student feedback",
+      "discipline-specific"
+    ],
+    "guideline": "GTAs should familiarize themselves with various Classroom Assessment Techniques (CATs) to effectively evaluate student understanding and engagement. By selecting appropriate CATs based on their teaching goals and the specific discipline, GTAs can gather meaningful feedback and adapt their teaching strategies accordingly."
+  },
+  {
+    "id": "KB_041",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.14-14) - Classroom Assessment Techniques (CATs)",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "assessment",
+      "teaching goals",
+      "feedback",
+      "student engagement",
+      "evaluation"
+    ],
+    "guideline": "GTAs should familiarize themselves with various Classroom Assessment Techniques (CATs) to effectively assess student learning and engagement. By selecting appropriate CATs based on their teaching goals, GTAs can gather valuable feedback on student understanding and adapt their instruction accordingly."
+  },
+  {
+    "id": "KB_042",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.14-15) - Collaborative Classroom Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "collaboration",
+      "classroom assessment",
+      "teaching goals",
+      "feedback",
+      "peer insights"
+    ],
+    "guideline": "GTAs should engage in collaborative discussions with colleagues about teaching goals and assessment techniques to enhance their understanding and effectiveness. By sharing insights and adapting Classroom Assessment Techniques (CATs) together, educators can create a more enriching learning environment and improve their assessment strategies based on diverse perspectives."
+  },
+  {
+    "id": "KB_043",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.17-17) - Classroom Assessment Techniques",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "assessment",
+      "feedback",
+      "teaching",
+      "learning",
+      "engagement",
+      "evaluation"
+    ],
+    "guideline": "GTAs should implement classroom assessment techniques to gather feedback on student understanding and engagement. This can involve using quick surveys or informal assessments to gauge where students are struggling. Educators can evaluate the effectiveness of these techniques by analyzing the feedback to adjust their teaching strategies accordingly."
+  },
+  {
+    "id": "KB_044",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.18-21) - Classroom Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "feedback",
+      "learning",
+      "teaching",
+      "assessment",
+      "improvement"
+    ],
+    "guideline": "GTAs should regularly observe students during learning activities and collect feedback to understand their learning processes. This information can help GTAs adjust their teaching methods to enhance student learning outcomes effectively."
+  },
+  {
+    "id": "KB_045",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.21-22) - Continuous Monitoring of Student Learning",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "assessment",
+      "learning gaps",
+      "feedback",
+      "monitoring",
+      "student progress"
+    ],
+    "guideline": "GTAs should implement regular assessments to gauge student understanding at various points throughout the course, rather than waiting until the end. This allows for timely feedback and adjustments to teaching strategies, ensuring that students are on track to meet learning objectives."
+  },
+  {
+    "id": "KB_046",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.22-22) - Classroom Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "learning improvement",
+      "self-assessment",
+      "metacognitive skills",
+      "student responsibility",
+      "formative assessment"
+    ],
+    "guideline": "GTAs should focus on helping students observe and improve their own learning rather than solely on teaching methods. Encourage students to reflect on their study habits and develop metacognitive skills to take responsibility for their learning. Educators can evaluate this by assessing changes in student engagement and self-directed learning behaviors."
+  },
+  {
+    "id": "KB_047",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.22-23) - Formative Classroom Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "formative assessment",
+      "student engagement",
+      "learning improvement",
+      "self-assessment",
+      "teaching feedback"
+    ],
+    "guideline": "GTAs should actively involve students in the assessment process, encouraging them to reflect on their learning and participate in discussions about their progress. Educators can evaluate the effectiveness of this approach by observing increased student participation, motivation, and understanding of course content."
+  },
+  {
+    "id": "KB_048",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.23-23) - Formative Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "formative assessment",
+      "student learning",
+      "feedback",
+      "anonymous",
+      "context-specific",
+      "teaching techniques"
+    ],
+    "guideline": "GTAs should implement formative assessments to gather information on student learning without the pressure of grades. This can be done through anonymous surveys or quick feedback tools that help identify areas where students struggle, allowing educators to adjust their teaching methods accordingly."
+  },
+  {
+    "id": "KB_049",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.23-24) - Classroom Microculture Awareness",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "classroom dynamics",
+      "student background",
+      "teaching adaptation",
+      "learning environment",
+      "microculture"
+    ],
+    "guideline": "GTAs should recognize that each class develops its own unique microculture influenced by students' diverse backgrounds and the course context. They should adapt their teaching strategies to fit this context, while also being aware that their teaching can shape the classroom environment. Evaluating this involves observing student engagement and performance, and adjusting approaches based on feedback and classroom interactions."
+  },
+  {
+    "id": "KB_050",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.24-24) - Classroom Assessment Techniques",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "feedback",
+      "assessment",
+      "learning",
+      "teaching",
+      "communication",
+      "engagement"
+    ],
+    "guideline": "GTA should regularly use simple Classroom Assessment Techniques to gather feedback from students about their understanding and learning progress. After collecting this feedback, the GTA should provide students with constructive responses and suggestions for improvement, thereby closing the feedback loop. This ongoing process helps to identify gaps in understanding and adjust teaching strategies accordingly."
+  },
+  {
+    "id": "KB_051",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.24-25) - Classroom Assessment Techniques",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "self-assessment",
+      "metacognitive skills",
+      "student feedback",
+      "learning gaps",
+      "classroom techniques"
+    ],
+    "guideline": "GTAs should implement regular self-assessment techniques to help students identify their understanding and learning gaps during and after class. By encouraging students to reflect on their own learning processes, GTAs can foster metacognitive skills, allowing students to become more aware of their strengths and weaknesses. Educators should evaluate the effectiveness of these techniques by observing student engagement and improvement in subsequent assessments."
+  },
+  {
+    "id": "KB_052",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.25-25) - Classroom Assessment Techniques",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "feedback",
+      "assessment",
+      "student learning",
+      "teaching quality",
+      "evaluation",
+      "improvement"
+    ],
+    "guideline": "GTAs should provide timely feedback to students before major assessments to enhance learning and retention. By assessing students early, educators can identify areas for improvement and adjust their teaching strategies accordingly, ensuring that students are engaged and understand the material."
+  },
+  {
+    "id": "KB_053",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.25-26) - Micro-Level Assessment",
+    "personas": [
+      "The Confused-but-Eager",
+      "The Ordinary"
+    ],
+    "keywords": [
+      "classroom assessment",
+      "student learning",
+      "faculty involvement",
+      "goals and objectives",
+      "grass-roots movement"
+    ],
+    "guideline": "GTAs should encourage faculty to make their teaching goals and objectives explicit to students, fostering a shared understanding of learning outcomes. By involving both faculty and students in the assessment process, educators can create a more effective learning environment that directly addresses the quality of student learning."
+  },
+  {
+    "id": "KB_054",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.26-26) - Explicit Goals and Objectives",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "teaching goals",
+      "assessment",
+      "student learning",
+      "course content",
+      "feedback"
+    ],
+    "guideline": "Graduate Teaching Assistants should help clarify and articulate the specific skills and competencies that align with the course content when discussing goals with students. This involves guiding students to understand not just what they are learning, but why it matters and how it applies to real-world scenarios. Educators can evaluate this by seeking feedback on whether students grasp these objectives and can connect them to their learning experiences."
+  },
+  {
+    "id": "KB_055",
+    "source": "7- Classroom Assessment Techniques_ A Handbook for College Teachers.pdf (p.26-27) - Teaching Goals Inventory",
+    "personas": [
+      "The Confused-but-Eager"
+    ],
+    "keywords": [
+      "teaching goals",
+      "assessment",
+      "feedback",
+      "learning outcomes",
+      "course content"
+    ],
+    "guideline": "GTAs should utilize the Teaching Goals Inventory to clarify and identify specific teaching goals for their courses. By reflecting on these goals, they can tailor their feedback to students, ensuring it is focused and relevant to the learning outcomes they wish to achieve."
+  },
+  {
+    "id": "CWC_01",
+    "personas": ["The Confused-but-Eager", "The Skeptic", "The Debater", "The Ordinary"],
+    "keywords": ["stress", "anxious", "anxiety", "depressed", "overwhelmed", "cry", "insomnia", "sleep", "panic", "personal", "mental", "helpless"],
+    "guideline": "When a student shows signs of psychological or personal distress, be proactive and calm: listen non-judgmentally, allow room for them to express feelings, verify your understanding, instill realistic hope, and clarify confidentiality (noting safety exceptions if they pose a danger to themselves or others)."
+  },
+  {
+    "id": "CWC_02",
+    "personas": ["The Confused-but-Eager", "The Skeptic", "The Debater", "The Ordinary"],
+    "keywords": ["counsel", "referral", "help", "crisis", "suicide", "hurt", "give up", "wellness", "emergency", "absent", "mental"],
+    "guideline": "For personal or mental health difficulties, consult Course Instructors, TACs, or Student Wellness Managers, and offer a consent-based referral to HKUST Counseling and Wellness Center (Room 5003, Lift 3; 2358 6696; counsel@ust.hk), 24/7 HEARing Helpline (8208 2688), or Campus Emergency (2358 8999). Advice for Faculty/Staff: https://counsel.hkust.edu.hk/page.php?section=Resources&subsection=28&anchor=adviceforfacultystaff"
+  }
+]
